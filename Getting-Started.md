@@ -3,11 +3,11 @@ The following guide will demonstrate how you can get started within 10 minutes o
 
 <a name="pre-requisites"></a>
 
-### 2.1. Pre-requisites
+### Pre-requisites
 
 <a id="markdown-pre-requisites" name="pre-requisites"></a>
 
-#### 2.1.1. Install Node.js with npm
+#### Install Node.js with npm
 
 <a id="markdown-install-node.js-with-npm" name="install-node.js-with-npm"></a>
 
@@ -18,7 +18,7 @@ The following guide will demonstrate how you can get started within 10 minutes o
 3. Download and run the latest **LTS** installer for your operating system.
 4. When the installer finishes, try step 1 again. If it fails, please restart your terminal. If it still does not work, reboot your computer and try the version check then.
 
-#### 2.1.2. Install the Git Command Line
+#### Install the Git Command Line
 
 <a id="markdown-install-the-git-command-line" name="install-the-git-command-line"></a>
 
@@ -32,7 +32,7 @@ The following guide will demonstrate how you can get started within 10 minutes o
 
 <a name="install-mcdev"></a>
 
-### 2.2. Install Accenture SFMC DevTools
+### Install Accenture SFMC DevTools
 
 <a id="markdown-install-accenture-sfmc-devtools" name="install-accenture-sfmc-devtools"></a>
 
@@ -51,7 +51,7 @@ When completed run `mcdev --version` and it will show you which version you inst
 >
 > You may choose to install mcdev globally or locally. Global install runs faster and allows you to initialize new projects by running `mcdev init` in any directory. If your project does require a local installation, please refer to the [Local Install Guide](#local-install).
 
-### 2.3. Initial project setup
+### Initial project setup
 
 <a id="markdown-initial-project-setup" name="initial-project-setup"></a>
 
@@ -85,7 +85,7 @@ After the successful installation, you will now need to set up the connection to
    3. Add this as your repository remote named "origin". If you use a GUI-based tool, that should be fairly simple, otherwise, execute `git remote add origin YOUR-URL` in your project folder.
    4. Now run `git push -u origin master` to start the upload.
 
-### 2.4. Joining a project that was set up before
+### Joining a project that was set up before
 
 <a id="markdown-joining-a-project-that-was-set-up-before" name="joining-a-project-that-was-set-up-before"></a>
 
@@ -101,7 +101,7 @@ If Accenture SFMC DevTools was already used to set up the project by somebody in
 7. At this point, the system will recognize the previously set up project and ask you for `EID (Parent MID)`, `Client ID`, `Client Secret` and the `Authentication Base URI`.
 8. Done.
 
-### 2.5. Recommended additional installs
+### Recommended additional installs
 
 <a id="markdown-recommended-additional-installs" name="recommended-additional-installs"></a>
 
@@ -140,7 +140,7 @@ Please note that Visual Studio Code might warn you about using the local install
 
 ![VSCode Eslint install warning](img/README.md/vscode-eslint-allow_everywhere.jpg)
 
-### 2.6 Using mcdev in other node packages
+### Using mcdev in other node packages
 
 Install it locally first via the following (or with a [specific version](#41-installing-specific-version)):
 
