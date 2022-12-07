@@ -7,7 +7,7 @@
 
 Accenture Salesforce Marketing Cloud DevTools (mcdev) is a rapid deployment/rollout, backup and development tool for Salesforce Marketing Cloud. It allows you to retrieve and deploy configuration and code across Business Units and instances.
 
-## Quick start
+## Install
 
 Run the following to install Accenture SFMC DevTools on your computer:
 
