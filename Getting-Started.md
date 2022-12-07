@@ -1,47 +1,35 @@
-Accenture SFMC DevTools can be installed as Node.JS package. 
+Accenture SFMC DevTools can be installed as Node.JS package.
 The following guide will demonstrate how you can get started within 10 minutes or less.
-
-<a name="pre-requisites"></a>
 
 ### Pre-requisites
 
-<a id="markdown-pre-requisites" name="pre-requisites"></a>
-
 #### Install Node.js with npm
 
-<a id="markdown-install-node.js-with-npm" name="install-node.js-with-npm"></a>
-
 1. To check if it is already installed, at the OS command prompt, type: `node --version`
-   - If this command reports Node version 14.16.x or later, you’re done—proceed to the next installation. If the reported version is earlier than 14.16.x, continue to step 2.
-   - If you get a “command not found” error message, continue to step 2.
+    - If this command reports Node version 14.16.x or later, you’re done—proceed to the next installation. If the reported version is earlier than 14.16.x, continue to step 2.
+    - If you get a “command not found” error message, continue to step 2.
 2. In a web browser, go to [nodejs.org](https://nodejs.org)
 3. Download and run the latest **LTS** installer for your operating system.
 4. When the installer finishes, try step 1 again. If it fails, please restart your terminal. If it still does not work, reboot your computer and try the version check then.
 
 #### Install the Git Command Line
 
-<a id="markdown-install-the-git-command-line" name="install-the-git-command-line"></a>
-
 1. To check if git is already installed, at the OS command prompt, type: `git version`
-   - If this command reports a git version such as “git version 2.31.0” (or "git version 2.31.0.windows.1" on Windows), you’re done. Proceed to native Android or iOS environment setup.
-   - If you get a “command not found” error message, continue to step 2.
+    - If this command reports a git version such as “git version 2.31.0” (or "git version 2.31.0.windows.1" on Windows), you’re done. Proceed to native Android or iOS environment setup.
+    - If you get a “command not found” error message, continue to step 2.
 2. Go to [git-scm.com/downloads](https://git-scm.com/downloads).
 3. Under Downloads, click the icon for your operating system.
 4. Run the installer.
 5. When the installer finishes, try step 1 again. If it fails, please restart your terminal. If it still does not work, reboot your computer and try the version check then.
 
-<a name="install-mcdev"></a>
-
 ### Install Accenture SFMC DevTools
-
-<a id="markdown-install-accenture-sfmc-devtools" name="install-accenture-sfmc-devtools"></a>
 
 If you experience issues installing Accenture SFMC DevTools, please check out the [Troubleshoot Install/Update](#troubleshoot-installupdate) section in this manual.
 
 **How to:**
 
 1. Install Accenture SFMC DevTools by running `npm install -g mcdev` (prefix with `sudo` on MacOS)
-   - If you get an error, please see the below troubleshooting section.
+    - If you get an error, please see the below troubleshooting section.
 
 When completed run `mcdev --version` and it will show you which version you installed (e.g. `4.1.12`).
 
@@ -53,47 +41,43 @@ When completed run `mcdev --version` and it will show you which version you inst
 
 ### Initial project setup
 
-<a id="markdown-initial-project-setup" name="initial-project-setup"></a>
-
 After the successful installation, you will now need to set up the connection to your Marketing Cloud instance.
 
 1. In your Marketing Cloud instance
-   1. Ensure that you **selected** your **Parent/Global Business Unit**.
-   2. Go to `Setup -> Apps -> Installed Packages`.
-   3. Create a new "installed package" and name it "Accenture SFMC DevTools Deployment Tool"
-      > Note: On some older SFMC instances it will ask you if you want the enhanced version. Please enable this option.
-   4. Click on the _Add Component_ button and select `API Integration` with `Server-To-Server` mode.
-   5. Make sure you grant all available rights.
-   6. Go to the access tab and grant it access to all Business Units that you want to use it for, but ensure that the Parent/Global Business Unit is among these.
-      - _Why?_ Shared Data Extensions, roles, users, Business Unit info and some other metadata is internally stored solely on the parent Business Unit and hence can only be retrieved and updated via that BU.
-   7. Note down _EID_ (Parent MID), _Client Id_, _Client Secret_ and _Authentication Base URI_.
+    1. Ensure that you **selected** your **Parent/Global Business Unit**.
+    2. Go to `Setup -> Apps -> Installed Packages`.
+    3. Create a new "installed package" and name it "Accenture SFMC DevTools Deployment Tool"
+        > Note: On some older SFMC instances it will ask you if you want the enhanced version. Please enable this option.
+    4. Click on the _Add Component_ button and select `API Integration` with `Server-To-Server` mode.
+    5. Make sure you grant all available rights.
+    6. Go to the access tab and grant it access to all Business Units that you want to use it for, but ensure that the Parent/Global Business Unit is among these.
+        - _Why?_ Shared Data Extensions, roles, users, Business Unit info and some other metadata is internally stored solely on the parent Business Unit and hence can only be retrieved and updated via that BU.
+    7. Note down _EID_ (Parent MID), _Client Id_, _Client Secret_ and _Authentication Base URI_.
 2. In your project folder
-   1. Open a CLI in your project folder (e.g. `C:\repos\MyProject\` on Windows or `~/repos/MyProject/` on Mac)
-   2. Run `mcdev init` to start the interactive setup wizard.
-      1. If not found yet, default configuration files will be copied into your project folder, copied by initializing an npm project and a local Git repository.
-      2. The wizard will ask you to name your credential. The name you choose here will be used by all team members because the config is shared via Git.
-         > Being specific here reduces the chance of deploying to the wrong server (instance) in stressful situations. We suggest you use something like `ClientName`, or `ClientName-ProjectName` if you have multiple projects with the same client. In case your project uses multiples instances you might like to use something like `Client-ProjectName-Sandbox` and `Client-ProjectName-PROD`.
-      3. It will then continue to ask for the EID (Parent MID), client ID, client secret and Authentication Base URI.
-      4. The credentials will be automatically tested & your list of BUs downloaded until finally the central configuration file `.mcdevrc.json` gets created in your project folder.
-      5. The last step is to download an initial backup and commit it into git. No worries - the wizard does that for you!
-   3. If this is the first time you set up Accenture SFMC DevTools or you recently upgraded Accenture SFMC DevTools, please restart VS Code now! A pop-up will likely appear in the lower right corner prompting you to install recommended extensions.
-   4. Done.
+    1. Open a CLI in your project folder (e.g. `C:\repos\MyProject\` on Windows or `~/repos/MyProject/` on Mac)
+    2. Run `mcdev init` to start the interactive setup wizard.
+        1. If not found yet, default configuration files will be copied into your project folder, copied by initializing an npm project and a local Git repository.
+        2. The wizard will ask you to name your credential. The name you choose here will be used by all team members because the config is shared via Git.
+            > Being specific here reduces the chance of deploying to the wrong server (instance) in stressful situations. We suggest you use something like `ClientName`, or `ClientName-ProjectName` if you have multiple projects with the same client. In case your project uses multiples instances you might like to use something like `Client-ProjectName-Sandbox` and `Client-ProjectName-PROD`.
+        3. It will then continue to ask for the EID (Parent MID), client ID, client secret and Authentication Base URI.
+        4. The credentials will be automatically tested & your list of BUs downloaded until finally the central configuration file `.mcdevrc.json` gets created in your project folder.
+        5. The last step is to download an initial backup and commit it into git. No worries - the wizard does that for you!
+    3. If this is the first time you set up Accenture SFMC DevTools or you recently upgraded Accenture SFMC DevTools, please restart VS Code now! A pop-up will likely appear in the lower right corner prompting you to install recommended extensions.
+    4. Done.
 3. Sharing the project with your team
-   1. Make sure you have a Git repo (Bitbucket, GitHub, GitLab) set up somewhere. If you are an SI partner, usually, your client will have to do this for you.
-      > While running `mcdev init`, the tool already made sure to set up a local Git repo for you. Now, you need to upload ("push") it to the online repo:
-   2. Open the URL of your online repo and find the "CLONE" button. This will likely show you a normal URL, ending on ".git"
-   3. Add this as your repository remote named "origin". If you use a GUI-based tool, that should be fairly simple, otherwise, execute `git remote add origin YOUR-URL` in your project folder.
-   4. Now run `git push -u origin master` to start the upload.
+    1. Make sure you have a Git repo (Bitbucket, GitHub, GitLab) set up somewhere. If you are an SI partner, usually, your client will have to do this for you.
+        > While running `mcdev init`, the tool already made sure to set up a local Git repo for you. Now, you need to upload ("push") it to the online repo:
+    2. Open the URL of your online repo and find the "CLONE" button. This will likely show you a normal URL, ending on ".git"
+    3. Add this as your repository remote named "origin". If you use a GUI-based tool, that should be fairly simple, otherwise, execute `git remote add origin YOUR-URL` in your project folder.
+    4. Now run `git push -u origin master` to start the upload.
 
 ### Joining a project that was set up before
-
-<a id="markdown-joining-a-project-that-was-set-up-before" name="joining-a-project-that-was-set-up-before"></a>
 
 If Accenture SFMC DevTools was already used to set up the project by somebody in your team, including all of the steps in the above chapter [Initial project configuration](#initial-project-setup), then basically you are in luck. Things are much faster from here on:
 
 1. Make sure you went through the chapters [Pre-requisites](#pre-requisites) and [Install Accenture SFMC DevTools](#install-mcdev). Do skip [Initial project configuration](#initial-project-setup)!
 2. Acquire the URL to your Git repo and Clone it to your computer. It should end on `.git`. Also ask your team lead for `EID (Parent MID)`, `Client ID`, `Client Secret` and the `Authentication Base URI`. You will need this later.
-   > We recommend you create a folder like `C:\repos\` and clone the repo for your current project into that. By default, the repo name will be suggested as a sub-folder name which you should keep in place. That way you will always have one folder in which all your projects can be found in with their respective sub-folders.
+    > We recommend you create a folder like `C:\repos\` and clone the repo for your current project into that. By default, the repo name will be suggested as a sub-folder name which you should keep in place. That way you will always have one folder in which all your projects can be found in with their respective sub-folders.
 3. Open your main repo folder (e.g. `C:\repos\`) in the CLI of your choice (e.g. PowerShell on Windows)
 4. now execute `git clone YOUR-REPO-URL`. This will create a sub-folder with the name of the repo and download everything for you into it (e.g. `C:\repos\YOUR-REPO\`)
 5. Still in the command prompt, execute `cd YOUR-REPO`. This will switch your current folder (visible before the command prompt) to the new repo folder (`C:\repos\YOUR-REPO\`).
@@ -102,8 +86,6 @@ If Accenture SFMC DevTools was already used to set up the project by somebody in
 8. Done.
 
 ### Recommended additional installs
-
-<a id="markdown-recommended-additional-installs" name="recommended-additional-installs"></a>
 
 The following seeks to enhance your daily process. Our guide assumes that you are using [Visual Studio Code](https://code.visualstudio.com/download) to develop, backup and deploy your project. For smooth operations, we highly recommend the following Marketing Cloud specific plugins for it.
 
@@ -127,14 +109,14 @@ The "Workspace Recommendations" were defined by Accenture SFMC DevTools. Clickin
 
 **Node modules:**
 
-- [eslint](https://npmjs.com/package/eslint): code linting
-- [eslint-config-prettier](http://npmjs.com/package/eslint-config-prettier): ensures that prettier and eslint do not have conflicting rules
-- [eslint-config-ssjs](http://npmjs.com/package/eslint-config-ssjs): allows you to have accurate code linting in \*.SSJS files
-- [eslint-plugin-jsdoc](http://npmjs.com/package/eslint-plugin-jsdoc): will help you write proper jsdoc comments in your SSJS code
-- [eslint-plugin-prettier](http://npmjs.com/package/eslint-plugin-prettier): runs prettier and ESlint together
-- [prettier](https://prettier.io): opinionated code formatter
-- [npm-check](http://npmjs.com/package/npm-check): makes it easier to keep your node modules up-to-date
-- [sfmc-boilerplate](http://npmjs.com/package/sfmc-boilerplate): build tool for your more complex email, cloudpage and automation code.
+-   [eslint](https://npmjs.com/package/eslint): code linting
+-   [eslint-config-prettier](http://npmjs.com/package/eslint-config-prettier): ensures that prettier and eslint do not have conflicting rules
+-   [eslint-config-ssjs](http://npmjs.com/package/eslint-config-ssjs): allows you to have accurate code linting in \*.SSJS files
+-   [eslint-plugin-jsdoc](http://npmjs.com/package/eslint-plugin-jsdoc): will help you write proper jsdoc comments in your SSJS code
+-   [eslint-plugin-prettier](http://npmjs.com/package/eslint-plugin-prettier): runs prettier and ESlint together
+-   [prettier](https://prettier.io): opinionated code formatter
+-   [npm-check](http://npmjs.com/package/npm-check): makes it easier to keep your node modules up-to-date
+-   [sfmc-boilerplate](http://npmjs.com/package/sfmc-boilerplate): build tool for your more complex email, cloudpage and automation code.
 
 Please note that Visual Studio Code might warn you about using the local installation of ESLint with a pop-up like the following. Please confirm this with `Allow` or, if you are certain about what you are doing, with `Allow Everywhere`. Inside of Accenture SFMC DevTools project folders this warning is normal because we ask to install the VSCode extension and the node module for ESLint.
 
@@ -151,13 +133,13 @@ npm install --save mcdev
 And then require it in your code:
 
 ```javascript
-const mcdev = require('mcdev');
+const mcdev = require("mcdev");
 
 // download all metadata from your instance's Parent BU
-mcdev.retrieve('MyCredential/_ParentBU_');
+mcdev.retrieve("MyCredential/_ParentBU_");
 
 // or download all metadata from your instance's Parent BU
-mcdev.retrieve('MyCredential/_ParentBU_', 'dataExtension');
+mcdev.retrieve("MyCredential/_ParentBU_", "dataExtension");
 ```
 
 For more details on the available methods look out for what Intellisense will return or refer to the [developer documentation](docs/dist/documentation.md).
