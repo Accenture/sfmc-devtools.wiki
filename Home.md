@@ -31,3 +31,21 @@ That will load `node_packages/mcdev/lib/index.js`. It can make sense to directly
 ## Changelog
 
 Find info on the latest releases with a detailed changelog in the [GitHub Releases tab](https://github.com/Accenture/sfmc-devtools/releases).
+
+## Main Contacts
+
+The people that lead this project:
+
+<table><tbody><tr><td align="center" valign="top" width="11%">
+<a href="https://www.linkedin.com/in/joernberkefeld/">
+<img src="https://github.com/JoernBerkefeld.png" width="250" height="250"><br />
+<b>Jörn Berkefeld</b>
+</a><br>
+<a href="https://github.com/JoernBerkefeld">GitHub profile</a>
+</td><td align="center" valign="top" width="11%">
+<a href="https://www.linkedin.com/in/douglasmidgley/">
+<img src="https://github.com/DougMidgley.png" width="250" height="250"><br />
+<b>Doug Midgley</b>
+</a><br>
+<a href="https://github.com/DougMidgley">GitHub profile</a>
+</td></tr></tbody></table>
