@@ -7,7 +7,9 @@
 
 Accenture Salesforce Marketing Cloud DevTools (mcdev) is a rapid deployment/rollout, backup and development tool for Salesforce Marketing Cloud. It allows you to retrieve and deploy configuration and code across Business Units and instances.
 
-## Install
+## Quick start
+
+### Install
 
 Run the following to install Accenture SFMC DevTools on your computer:
 
@@ -15,22 +17,37 @@ Run the following to install Accenture SFMC DevTools on your computer:
 npm install -g mcdev
 ```
 
-## Include in your package
+A more detailed guide on installing mcdev is in the [Getting Started section](/Accenture/sfmc-devtools/wiki/02.-Getting-Started) of this wiki.
 
-First, install it as dependency:
+### Include in your package
+
+First, install it as a dependency:
+
 ```bash
 npm install mcdev --save
 ```
 
 You can then include it in your code with:
+
 ```javascript
 const mcdev = require('mcdev');
 ```
+
 That will load `node_packages/mcdev/lib/index.js`. It can make sense to directly include other files if you have a special scenario. We've done that in our example for [retrieveChangelog.js](/Accenture/sfmc-devtools/blob/main/lib/retrieveChangelog.js) or in more detail, in our child-project [sfmc-devtools-copado](/Accenture/sfmc-devtools-copado) to get full control over certain aspects.
+
+## Documentation
+
+Please check out the navigation bar to the right of this text for the full documentation.
 
 ## Changelog
 
 Find info on the latest releases with a detailed changelog in the [GitHub Releases tab](https://github.com/Accenture/sfmc-devtools/releases).
+
+## Contribute
+
+If you want to enhance Accenture SFMC DevTools, you can fork the repo and create a pull request. Please understand that we must conduct a code review before accepting your changes.
+
+More details on how to best do that are described in our [wiki](https://github.com/Accenture/sfmc-devtools/wiki/10.-Contribute).
 
 ## Main Contacts
 
