@@ -30,10 +30,26 @@ npm install mcdev --save
 You can then include it in your code with:
 
 ```javascript
-const mcdev = require('mcdev');
+import mcdev from 'mcdev';
 ```
 
 That will load `node_packages/mcdev/lib/index.js`. It can make sense to directly include other files if you have a special scenario. We've done that in our example for [retrieveChangelog.js](/Accenture/sfmc-devtools/blob/main/lib/retrieveChangelog.js) or in more detail, in our child-project [sfmc-devtools-copado](/Accenture/sfmc-devtools-copado) to get full control over certain aspects.
+
+If you want to hook into some of the internals, importing the type classes and there definitions might come in handy:
+
+```javascript
+import mcdevDefinition from 'mcdev/lib/MetadataTypeDefinitions';
+import mcdevType from 'mcdev/lib/MetadataTypeInfo';
+
+const DataExtension = mcdevType.dataExtension;
+const dataExtensionConfig = mcdevDefinition.dataExtension;
+```
+
+Internal type declarations are usable via this import:
+
+```javascript
+import types from 'mcdev/types/mcdev.d';
+```
 
 ## Documentation
 
