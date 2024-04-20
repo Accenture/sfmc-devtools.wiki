@@ -19,6 +19,10 @@ npm install -g mcdev
 
 A more detailed guide on installing mcdev is in the [Getting Started section](/Accenture/sfmc-devtools/wiki/02.-Getting-Started) of this wiki.
 
+### VSCode Extension
+
+We also provide a [VSCode extension](https://marketplace.visualstudio.com/items?itemName=Accenture-oss.sfmc-devtools-vscode) that integrates SFMC DevTools into your IDE. You can install it from the [VSCode Marketplace](https://marketplace.visualstudio.com/items?itemName=Accenture-oss.sfmc-devtools-vscode).
+
 ### Include in your package
 
 First, install it as a dependency:
