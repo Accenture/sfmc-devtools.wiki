@@ -7,6 +7,11 @@
 
 Accenture Salesforce Marketing Cloud DevTools (mcdev) is a rapid deployment/rollout, backup and development tool for Salesforce Marketing Cloud. It allows you to retrieve and deploy configuration and code across Business Units and instances.
 
+## Requirements
+
+- **Node.js**: `^20.19.0 || ^22.13.0 || >=24` (LTS versions recommended)
+- **Git**: Any recent version
+
 ## Quick start
 
 ### Install
@@ -39,7 +44,7 @@ import mcdev from 'mcdev';
 
 That will load `node_packages/mcdev/lib/index.js`. It can make sense to directly include other files if you have a special scenario. We've done that in our example for [retrieveChangelog.js](/Accenture/sfmc-devtools/blob/main/lib/retrieveChangelog.js) or in more detail, in our child-project [sfmc-devtools-copado](/Accenture/sfmc-devtools-copado) to get full control over certain aspects.
 
-> :warning: **Note: The CommonJS module format `const mcdev = require('mcdev')` is no longer supported starting with version 6.0.0 of mcdev!**
+> :warning: **Note: The CommonJS module format `const mcdev = require('mcdev')` is no longer supported starting with version 6.0.0 of mcdev! Use ES module imports instead.**
 
 If you want to hook into some of the internals, importing the type classes and there definitions might come in handy:
 
