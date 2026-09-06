@@ -9,7 +9,7 @@ Accenture Salesforce Marketing Cloud DevTools (mcdev) is a rapid deployment/roll
 
 ## Requirements
 
-- **Node.js**: `^20.19.0 || ^22.13.0 || >=24` (LTS versions recommended)
+- **Node.js**: `^22.13.0 || >=24` (LTS versions recommended; Node.js 20 and 21 are not supported by mcdev 10)
 - **Git**: Any recent version
 
 ## Quick start
